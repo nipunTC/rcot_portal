@@ -69,3 +69,19 @@ $(document).ready(function () {
     });
 });
 
+$(document).ready(function () {
+    $("#mobmenuToggle").click(function () {
+        // when clicked, toggle the 'active' class on the mobile menu and the 'no-scroll' class on the body
+        $("#mobileMenu").toggleClass("active");
+        $("body").toggleClass("no-scroll");
+        $(".mob-menu-cover").toggleClass("active");
+    });
+    // Close the mobile menu when clicking outside of it
+    $(document).click(function (event) {
+        if (!$(event.target).closest("#mobileMenu, #mobmenuToggle").length) {
+            $("#mobileMenu").removeClass("active");
+            $("body").removeClass("no-scroll");
+            $(".mob-menu-cover").removeClass("active");
+        }
+    });
+});

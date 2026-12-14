@@ -205,7 +205,7 @@
                     $('#paperResults').html(`
                         <div class="no-results">
                             <div class="before-search">
-                                <img src="<?= base_url("public/assets/img/not_found.svg") ?>" class="logo" alt="">
+                                <img src="<?= base_url("public/assets/img/not_found.svg") ?>" class="not-found-img" alt="">
                                 <h3>No Past Papers Found !</h3>
                             </div>
                         </div>

@@ -22,6 +22,7 @@
             --user-assign-dark-color : <?= !empty(session('user_color_dark')) ? (session('user_color_dark')) : '#432774' ?>;
         }
     </style>
+    <link rel="stylesheet" href="<?= base_url("public/assets/dashboard/assets/css/theme.css") ?>">
   
 </head>
 <body>

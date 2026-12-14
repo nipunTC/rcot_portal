@@ -20,7 +20,12 @@
                     <li><a href="<?= base_url('/faq')?>">FAQ</a></li>
                 </ul>
             </div>
-  
+            <div class="mobile-menu-toggle menu-icon">
+                <button class="btn btn-primary" id="mobmenuToggle" type="button">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+            
             <?php if (session('isLoggedIn') == 1): ?>
                 <div class="user-profile-dropdown">
                     <div class="welcome-text">
@@ -75,4 +80,36 @@
            </div>
         </div>
     </nav>
+        <div class="mob-menu-cover">
+            <div class="mobile-menu" id="mobileMenu">
+                <!-- side menu logo-->
+                <div class="logo-side">
+                    <a href="<?php base_url()?>">
+                        <img src="<?= base_url("public/assets/img/logo.png") ?>" class="logo" alt="">
+                        <div class="text-container">
+                            <h2>College Of Technology</h2>
+                            <p>Papers Download Portal</p>
+                        </div>
+                    </a>
+                </div>
+                <ul>
+                    <li><a href="<?= base_url('/') ?>">Home</a></li>
+                    <li><a href="<?= base_url('/about-us')?>">About us</a></li>
+                    <li><a href="<?= base_url('/notes')?>">Notes</a></li>
+                    <li><a href="<?= base_url('/help')?>">Help</a></li>
+                    <li><a href="<?= base_url('/faq')?>">FAQ</a></li>
+                </ul>
+                <!-- loin and sign up buttons -->
+                <div class="buttons-action">
+                    <button type="button" class="btn btn-primary me-2" data-bs-toggle="modal" data-bs-target="#loginModal">
+                    <i class="bi bi-door-open"></i> Sign In
+                    </button>
+                    
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#regusterModal">
+                    <i class="bi bi-person-add"></i> Sign Up
+                    </button>
+                </div>
+            
+            </div>
+        </div>
 </header>
